@@ -1,0 +1,50 @@
+[
+  {
+    "id": "auto_attack",
+    "name": "Auto-Attack",
+    "description": "Automatically swing at your target in combat without manual input.",
+    "apCost": 10,
+    "levelRequirement": 5,
+    "prerequisites": []
+  },
+  {
+    "id": "auto_pull",
+    "name": "Auto-Pull",
+    "description": "Automatically engage the nearest valid target when out of combat.",
+    "apCost": 25,
+    "levelRequirement": 10,
+    "prerequisites": ["auto_attack"]
+  },
+  {
+    "id": "auto_rest",
+    "name": "Auto-Rest",
+    "description": "Recover HP and mana between fights without thinking about it.",
+    "apCost": 25,
+    "levelRequirement": 10,
+    "prerequisites": []
+  },
+  {
+    "id": "auto_loot",
+    "name": "Auto-Loot",
+    "description": "Items drop directly into your inventory when slots are available.",
+    "apCost": 15,
+    "levelRequirement": 15,
+    "prerequisites": []
+  },
+  {
+    "id": "auto_sell",
+    "name": "Auto-Sell",
+    "description": "Common and uncommon loot automatically vendors itself for copper.",
+    "apCost": 25,
+    "levelRequirement": 20,
+    "prerequisites": ["auto_loot"]
+  },
+  {
+    "id": "camp_script",
+    "name": "Camp Script",
+    "description": "Full idle automation. Pull, attack, rest, and loot run on their own.",
+    "apCost": 75,
+    "levelRequirement": 25,
+    "prerequisites": ["auto_attack", "auto_pull", "auto_rest"]
+  }
+]

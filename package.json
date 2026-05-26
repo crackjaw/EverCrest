@@ -1,0 +1,48 @@
+{
+  "name": "evercrest",
+  "version": "0.1.0",
+  "description": "An incremental RPG stylized after mid-90s EverQuest. Hosted on Itch.io.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:all": "npm run test && npm run test:e2e",
+    "bench": "vitest bench --run",
+    "lint": "eslint 'src/**/*.ts' 'tests/**/*.ts'",
+    "lint:fix": "eslint 'src/**/*.ts' 'tests/**/*.ts' --fix",
+    "format": "prettier --write 'src/**/*.{ts,css,json}' 'tests/**/*.ts'",
+    "format:check": "prettier --check 'src/**/*.{ts,css,json}' 'tests/**/*.ts'"
+  },
+  "dependencies": {
+    "i18next": "^23.16.0",
+    "phaser": "3.85.2",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@testing-library/dom": "^10.4.0",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "@vitest/coverage-v8": "^4.1.7",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^9.1.0",
+    "fast-check": "^3.22.0",
+    "jsdom": "^25.0.0",
+    "prettier": "^3.3.0",
+    "terser": "^5.36.0",
+    "typescript": "^5.5.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

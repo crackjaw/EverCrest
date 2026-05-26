@@ -1,0 +1,120 @@
+:root {
+  --eq-bg-dark: #0a0a0a;
+  --eq-bg-stone: #1a1a1a;
+  --eq-bg-panel: #2a2a2a;
+  --eq-border-amber: #d4a017;
+  --eq-border-dim: #6a4f0a;
+  --eq-text-primary: #e8e8e8;
+  --eq-text-amber: #d4a017;
+  --eq-text-teal: #4ec9b0;
+  --eq-text-faded: #888888;
+  --eq-text-error: #d44a17;
+  --eq-text-success: #65d44a;
+  --eq-glow-amber: 0 0 8px rgba(212, 160, 23, 0.6);
+  --eq-glow-soft: 0 0 4px rgba(212, 160, 23, 0.3);
+  --eq-font-pixel: 'Press Start 2P', 'Courier New', monospace;
+  --eq-font-body: 'IM Fell DW Pica', Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--eq-bg-dark);
+  color: var(--eq-text-primary);
+  font-family: var(--eq-font-body);
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  position: relative;
+}
+
+#game-container,
+#game-container canvas {
+  display: block;
+  margin: 0 auto;
+}
+
+#ui-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+#ui-overlay > * {
+  pointer-events: auto;
+}
+
+button {
+  font-family: var(--eq-font-pixel);
+  font-size: 12px;
+  background: var(--eq-bg-panel);
+  color: var(--eq-text-amber);
+  border: 2px solid var(--eq-border-amber);
+  padding: 10px 16px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: box-shadow 120ms, transform 60ms;
+}
+
+button:hover:not(:disabled) {
+  box-shadow: var(--eq-glow-amber);
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--eq-text-amber);
+  outline-offset: 2px;
+}
+
+input[type='text'],
+input[type='range'] {
+  font-family: var(--eq-font-body);
+  background: var(--eq-bg-dark);
+  color: var(--eq-text-primary);
+  border: 1px solid var(--eq-border-dim);
+  padding: 6px 8px;
+}
+
+input[type='text']:focus {
+  border-color: var(--eq-border-amber);
+  outline: none;
+  box-shadow: var(--eq-glow-soft);
+}
+
+.evercrest-button-danger {
+  border-color: var(--eq-text-error) !important;
+  color: var(--eq-text-error) !important;
+}
+
+body.crt-scanline::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0.5) 1px,
+    rgba(0, 0, 0, 0) 3px
+  );
+  z-index: 100;
+  mix-blend-mode: multiply;
+}

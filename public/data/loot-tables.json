@@ -1,0 +1,181 @@
+[
+  {
+    "id": "lt_fire_beetle",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "fire_beetle_eye", "chance": 0.6, "maxQuantity": 1 },
+      { "itemId": "minor_healing_potion", "chance": 0.08, "maxQuantity": 1 }
+    ],
+    "rareDrops": [
+      { "itemId": "beetle_eye_pendant", "chance": 0.02 }
+    ],
+    "goldRange": { "min": 1, "max": 4 }
+  },
+  {
+    "id": "lt_skeleton",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "chipped_femur", "chance": 0.7, "maxQuantity": 1 },
+      { "itemId": "rusty_short_sword", "chance": 0.15, "maxQuantity": 1 },
+      { "itemId": "wooden_club", "chance": 0.2, "maxQuantity": 1 },
+      { "itemId": "padded_cap", "chance": 0.1, "maxQuantity": 1 },
+      { "itemId": "copper_band", "chance": 0.06, "maxQuantity": 1 }
+    ],
+    "rareDrops": [
+      { "itemId": "apprentice_wand", "chance": 0.04 }
+    ],
+    "goldRange": { "min": 0, "max": 6 }
+  },
+  {
+    "id": "lt_grizzly",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "bear_claw", "chance": 0.65, "maxQuantity": 2 },
+      { "itemId": "leather_jerkin", "chance": 0.1, "maxQuantity": 1 },
+      { "itemId": "studded_leather_boots", "chance": 0.08, "maxQuantity": 1 },
+      { "itemId": "trail_bread", "chance": 0.15, "maxQuantity": 2 }
+    ],
+    "rareDrops": [
+      { "itemId": "hunter_shortbow", "chance": 0.03 }
+    ],
+    "goldRange": { "min": 2, "max": 8 }
+  },
+  {
+    "id": "lt_gnoll_pup",
+    "guaranteedDrops": [],
+    "randomDrops": [{ "itemId": "gnoll_fang", "chance": 0.7, "maxQuantity": 1 }],
+    "rareDrops": [],
+    "goldRange": { "min": 1, "max": 5 }
+  },
+  {
+    "id": "lt_gnoll_warrior",
+    "guaranteedDrops": [{ "itemId": "gnoll_fang", "quantity": 1 }],
+    "randomDrops": [
+      { "itemId": "rusty_short_sword", "chance": 0.25, "maxQuantity": 1 },
+      { "itemId": "worn_buckler", "chance": 0.1, "maxQuantity": 1 },
+      { "itemId": "trail_bread", "chance": 0.2, "maxQuantity": 1 }
+    ],
+    "rareDrops": [
+      { "itemId": "ring_of_minor_warding", "chance": 0.02 },
+      { "itemId": "iron_warhammer", "chance": 0.03 }
+    ],
+    "goldRange": { "min": 4, "max": 12 }
+  },
+  {
+    "id": "lt_gnoll_shaman",
+    "guaranteedDrops": [{ "itemId": "gnoll_fang", "quantity": 1 }],
+    "randomDrops": [
+      { "itemId": "tattered_robe", "chance": 0.3, "maxQuantity": 1 },
+      { "itemId": "lesser_mana_potion", "chance": 0.25, "maxQuantity": 1 },
+      { "itemId": "spider_antivenom", "chance": 0.12, "maxQuantity": 1 }
+    ],
+    "rareDrops": [
+      { "itemId": "ring_of_minor_warding", "chance": 0.05 },
+      { "itemId": "carved_oak_staff", "chance": 0.03 }
+    ],
+    "goldRange": { "min": 8, "max": 24 }
+  },
+  {
+    "id": "lt_snow_wolf",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "wolf_pelt", "chance": 0.7, "maxQuantity": 1 },
+      { "itemId": "frost_pelt_cloak", "chance": 0.1, "maxQuantity": 1 },
+      { "itemId": "studded_leather_boots", "chance": 0.06, "maxQuantity": 1 }
+    ],
+    "rareDrops": [],
+    "goldRange": { "min": 6, "max": 18 }
+  },
+  {
+    "id": "lt_frost_goblin",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "goblin_ear", "chance": 0.65, "maxQuantity": 1 },
+      { "itemId": "leather_jerkin", "chance": 0.15, "maxQuantity": 1 },
+      { "itemId": "chain_coif", "chance": 0.08, "maxQuantity": 1 },
+      { "itemId": "greater_healing_potion", "chance": 0.06, "maxQuantity": 1 }
+    ],
+    "rareDrops": [],
+    "goldRange": { "min": 10, "max": 30 }
+  },
+  {
+    "id": "lt_ice_bear",
+    "guaranteedDrops": [{ "itemId": "frost_pelt_cloak", "quantity": 1 }],
+    "randomDrops": [
+      { "itemId": "bear_claw", "chance": 0.7, "maxQuantity": 3 },
+      { "itemId": "greater_healing_potion", "chance": 0.1, "maxQuantity": 1 }
+    ],
+    "rareDrops": [
+      { "itemId": "ember_focus_orb", "chance": 0.04 }
+    ],
+    "goldRange": { "min": 20, "max": 60 }
+  },
+  {
+    "id": "lt_bandit_thug",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "bandit_purse", "chance": 0.55, "maxQuantity": 1 },
+      { "itemId": "polished_steel_longsword", "chance": 0.15, "maxQuantity": 1 },
+      { "itemId": "greater_healing_potion", "chance": 0.1, "maxQuantity": 1 },
+      { "itemId": "iron_warhammer", "chance": 0.06, "maxQuantity": 1 }
+    ],
+    "rareDrops": [
+      { "itemId": "reinforced_gauntlets", "chance": 0.04 }
+    ],
+    "goldRange": { "min": 30, "max": 90 }
+  },
+  {
+    "id": "lt_bandit_archer",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "bandit_purse", "chance": 0.5, "maxQuantity": 1 },
+      { "itemId": "polished_steel_longsword", "chance": 0.1, "maxQuantity": 1 },
+      { "itemId": "oak_quarterstaff", "chance": 0.05, "maxQuantity": 1 },
+      { "itemId": "hunter_shortbow", "chance": 0.08, "maxQuantity": 1 }
+    ],
+    "rareDrops": [],
+    "goldRange": { "min": 28, "max": 96 }
+  },
+  {
+    "id": "lt_hill_giant",
+    "guaranteedDrops": [{ "itemId": "giants_belt_buckle", "quantity": 1 }],
+    "randomDrops": [
+      { "itemId": "giant_molar", "chance": 0.6, "maxQuantity": 2 },
+      { "itemId": "highpass_iron_helm", "chance": 0.4, "maxQuantity": 1 },
+      { "itemId": "iron_greaves", "chance": 0.25, "maxQuantity": 1 }
+    ],
+    "rareDrops": [
+      { "itemId": "giant_tooth_charm", "chance": 0.08 }
+    ],
+    "goldRange": { "min": 200, "max": 600 }
+  },
+  {
+    "id": "lt_shadow_wolf",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "shadow_pelt", "chance": 0.5, "maxQuantity": 1 }
+    ],
+    "rareDrops": [{ "itemId": "lichbone_wand", "chance": 0.02 }],
+    "goldRange": { "min": 40, "max": 120 }
+  },
+  {
+    "id": "lt_fallen_knight",
+    "guaranteedDrops": [],
+    "randomDrops": [
+      { "itemId": "tarnished_crest", "chance": 0.6, "maxQuantity": 1 },
+      { "itemId": "highpass_iron_helm", "chance": 0.2, "maxQuantity": 1 },
+      { "itemId": "iron_greaves", "chance": 0.15, "maxQuantity": 1 }
+    ],
+    "rareDrops": [{ "itemId": "lichbone_wand", "chance": 0.05 }],
+    "goldRange": { "min": 80, "max": 240 }
+  },
+  {
+    "id": "lt_lich_apprentice",
+    "guaranteedDrops": [{ "itemId": "lichbone_wand", "quantity": 1 }],
+    "randomDrops": [
+      { "itemId": "vial_of_bone_dust", "chance": 0.65, "maxQuantity": 1 }
+    ],
+    "rareDrops": [{ "itemId": "kithicor_amulet", "chance": 0.1 }],
+    "goldRange": { "min": 200, "max": 600 }
+  }
+]

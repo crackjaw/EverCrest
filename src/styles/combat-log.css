@@ -1,0 +1,92 @@
+.combat-log-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.combat-log-filter-header {
+  display: flex;
+  align-items: center;
+  padding: 2px 6px;
+  border-bottom: 1px solid var(--eq-border-dim);
+  background: var(--eq-bg-panel);
+}
+
+.combat-log-filter-toggle {
+  background: transparent;
+  border: none;
+  color: var(--eq-text-amber);
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+.combat-log-filter-toggle:hover {
+  color: var(--eq-text-primary);
+}
+
+.combat-log-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--eq-border-dim);
+  font-size: 10px;
+  background: var(--eq-bg-panel);
+}
+
+.combat-log-filter-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.combat-log-jump-button {
+  align-self: center;
+  margin: 4px auto;
+  padding: 2px 8px;
+  font-size: 10px;
+  background: var(--eq-bg-panel);
+  border: 1px solid var(--eq-border-amber);
+  color: var(--eq-text-amber);
+}
+
+.combat-log-messages {
+  overflow-y: auto;
+  flex: 1;
+  padding: 4px 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.combat-log-msg {
+  padding: 1px 0;
+  white-space: pre-wrap;
+}
+
+.combat-log-msg-hits_to_mob {
+  color: var(--eq-text-primary);
+}
+.combat-log-msg-hits_from_mob {
+  color: var(--eq-text-error);
+}
+.combat-log-msg-miss_by_you,
+.combat-log-msg-miss_by_mob {
+  color: var(--eq-text-faded);
+}
+.combat-log-msg-spell_cast,
+.combat-log-msg-spell_hit {
+  color: var(--eq-text-teal);
+}
+.combat-log-msg-loot,
+.combat-log-msg-xp {
+  color: var(--eq-text-amber);
+}
+.combat-log-msg-system {
+  color: var(--eq-text-success);
+}

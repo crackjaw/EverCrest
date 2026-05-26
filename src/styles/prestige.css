@@ -1,0 +1,238 @@
+.prestige-panel-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+}
+
+.prestige-header {
+  font-family: 'IM Fell DW Pica', serif;
+  font-size: 18px;
+  color: #e8d49a;
+  border-bottom: 1px solid #45402a;
+  padding-bottom: 4px;
+}
+
+.prestige-balance {
+  font-size: 13px;
+  color: #cabe8a;
+}
+
+.prestige-ascend-row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.prestige-ascend-button {
+  font-weight: bold;
+}
+
+.prestige-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.prestige-col {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 4px;
+}
+
+.prestige-col-head {
+  text-align: center;
+  font-weight: bold;
+  font-size: 12px;
+  color: #cabe8a;
+  padding: 2px;
+  border-bottom: 1px solid #45402a;
+  order: 999;
+}
+
+.prestige-node {
+  padding: 6px 4px;
+  border: 1px solid #45402a;
+  background: #1c1a14;
+  color: #cabe8a;
+  font-size: 11px;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 100ms ease, border-color 100ms ease;
+}
+
+.prestige-node.owned {
+  background: #2c3a1c;
+  border-color: #6b8a3a;
+  color: #d8e8b8;
+  cursor: default;
+}
+
+.prestige-node.affordable {
+  background: #2a2820;
+  border-color: #8a7a3a;
+  color: #f0e0a0;
+}
+
+.prestige-node.affordable:hover {
+  background: #3a3528;
+}
+
+.prestige-node.locked {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Toolbar reveal animation */
+.evercrest-toolbar button.prestige-reveal-anim {
+  animation: prestige-fade-in 400ms ease-out;
+}
+
+.evercrest-toolbar button.prestige-glow-pulse {
+  animation: prestige-glow 600ms ease-in-out infinite;
+}
+
+@keyframes prestige-fade-in {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes prestige-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(232, 212, 154, 0); }
+  50% { box-shadow: 0 0 12px 2px rgba(232, 212, 154, 0.6); }
+}
+
+/* Automation panel */
+.automation-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  overflow-y: auto;
+}
+.automation-balance {
+  font-family: 'IM Fell DW Pica', serif;
+  font-size: 16px;
+  color: #e8d49a;
+  border-bottom: 1px solid #45402a;
+  padding-bottom: 4px;
+}
+.automation-description {
+  font-size: 11px;
+  color: #a89870;
+  font-style: italic;
+}
+.automation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.automation-row {
+  border: 1px solid #45402a;
+  background: #1a1a14;
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.automation-row.owned { border-color: #6b8a3a; background: #2a3a1c; }
+.automation-row.affordable { border-color: #d4a017; }
+.automation-row.locked, .automation-row.too-expensive { opacity: 0.6; }
+.automation-row-head {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #e8d49a;
+}
+.automation-row-cost { color: #d4a017; font-size: 12px; }
+.automation-row.owned .automation-row-cost { color: #88cc44; }
+.automation-row-desc { font-size: 11px; color: #cabe8a; }
+.automation-row-meta { font-size: 10px; color: #888; }
+.automation-row-button {
+  align-self: flex-end;
+  margin-top: 4px;
+  padding: 3px 10px;
+  background: #1a1a14;
+  border: 1px solid #d4a017;
+  color: #d4a017;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.automation-row-button:hover:not(:disabled) { background: #2a2a1c; }
+.automation-row-button:disabled { opacity: 0.4; cursor: not-allowed; }
+.automation-row-button.active { background: #2a3a1c; border-color: #88cc44; color: #88cc44; }
+
+/* Merchant overlay */
+.merchant-panel { min-width: 460px; max-width: 540px; max-height: 80vh; display: flex; flex-direction: column; }
+.merchant-flavor { font-style: italic; color: #a89870; margin: 4px 0; font-size: 12px; }
+.merchant-status { font-weight: bold; color: #d4a017; margin: 6px 0; padding: 4px 8px; background: #1a1a14; border: 1px solid #45402a; }
+.merchant-list { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; min-height: 200px; max-height: 50vh; padding: 4px; background: #0e0e08; border: 1px solid #45402a; }
+.merchant-row { display: flex; align-items: center; gap: 8px; padding: 4px 8px; background: #1a1a14; border: 1px solid #2a2a14; }
+.merchant-row.is-trash { border-color: #5a4a14; background: #1f1c10; }
+.merchant-row:hover { background: #2a2a1c; }
+.merchant-row-sprite { width: 32px; height: 32px; flex-shrink: 0; }
+.merchant-row-meta { flex: 1; min-width: 0; }
+.merchant-row-name { color: #e8d49a; font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.merchant-row-sub { color: #888; font-size: 10px; }
+.merchant-row-sell { background: #1a1a14; border: 1px solid #d4a017; color: #d4a017; padding: 3px 12px; font-family: inherit; font-size: 11px; cursor: pointer; }
+.merchant-row-sell:hover { background: #2a2a1c; }
+.merchant-empty { padding: 24px; text-align: center; color: #888; font-style: italic; }
+.merchant-button-row { margin-top: 8px; }
+
+/* Help / controls overlay */
+.help-panel { min-width: 520px; max-width: 640px; max-height: 80vh; overflow-y: auto; }
+.help-section { margin-bottom: 12px; }
+.help-section h3 { color: #e8d49a; border-bottom: 1px solid #45402a; padding-bottom: 2px; margin: 8px 0 6px; font-size: 13px; }
+.help-table { display: flex; flex-direction: column; gap: 4px; }
+.help-row { display: flex; gap: 12px; font-size: 12px; align-items: baseline; }
+.help-kbd { display: inline-block; min-width: 110px; padding: 2px 6px; background: #1a1a14; border: 1px solid #45402a; color: #d4a017; font-family: 'IM Fell DW Pica', serif; font-size: 11px; text-align: center; flex-shrink: 0; }
+.help-desc { color: #cabe8a; }
+
+/* Wiki overlay */
+.wiki-panel { width: 90vw; max-width: 1100px; height: 85vh; max-height: 800px; display: flex; flex-direction: column; }
+.wiki-body { flex: 1; display: flex; gap: 8px; min-height: 0; }
+.wiki-sidebar { width: 220px; display: flex; flex-direction: column; gap: 4px; min-height: 0; }
+.wiki-categories { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid #45402a; padding-bottom: 4px; }
+.wiki-category { flex: 1; background: #1a1a14; border: 1px solid #45402a; color: #cabe8a; padding: 4px 6px; font-family: inherit; font-size: 11px; cursor: pointer; }
+.wiki-category:hover { background: #2a2a1c; }
+.wiki-category.active { background: #2a2a1c; border-color: #d4a017; color: #d4a017; }
+.wiki-entry-list { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 1px; background: #0e0e08; border: 1px solid #45402a; padding: 4px; }
+.wiki-entry { background: transparent; border: 1px solid transparent; color: #cabe8a; text-align: left; padding: 4px 6px; font-family: inherit; font-size: 11px; cursor: pointer; }
+.wiki-entry:hover { background: #1a1a14; }
+.wiki-entry.active { background: #2a2a1c; border-color: #d4a017; color: #d4a017; }
+.wiki-detail { flex: 1; overflow-y: auto; padding: 12px 16px; background: #0e0e08; border: 1px solid #45402a; min-width: 0; }
+.wiki-detail-heading { color: #e8d49a; font-family: 'IM Fell DW Pica', serif; font-size: 22px; border-bottom: 1px solid #45402a; padding-bottom: 6px; margin-top: 0; }
+.wiki-subhead { color: #d4a017; font-size: 13px; margin: 12px 0 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+.wiki-paragraph { color: #cabe8a; font-style: italic; font-size: 12px; line-height: 1.5; margin: 6px 0; }
+.wiki-section { margin-bottom: 8px; }
+.wiki-kv { display: grid; grid-template-columns: 130px 1fr; gap: 2px 12px; font-size: 12px; }
+.wiki-kv-row { display: contents; }
+.wiki-kv-key { color: #888; }
+.wiki-kv-val { color: #e8d49a; }
+.wiki-chip-row { display: flex; flex-wrap: wrap; gap: 4px; }
+.wiki-link { background: #1a1a14; border: 1px solid #45402a; color: #d4a017; padding: 3px 8px; font-family: inherit; font-size: 11px; cursor: pointer; }
+.wiki-link:hover { background: #2a2a1c; border-color: #d4a017; }
+.wiki-text-row { font-size: 12px; color: #cabe8a; margin: 2px 0; }
+.wiki-loot-list { display: flex; flex-direction: column; gap: 2px; }
+.wiki-loot-row { display: flex; align-items: center; gap: 8px; background: #1a1a14; border: 1px solid #2a2a14; padding: 4px 8px; font-family: inherit; cursor: pointer; text-align: left; }
+.wiki-loot-row:hover { background: #2a2a1c; border-color: #d4a017; }
+.wiki-loot-sprite { width: 28px; height: 28px; flex-shrink: 0; }
+.wiki-loot-text { flex: 1; min-width: 0; }
+.wiki-loot-name { color: #e8d49a; font-size: 12px; }
+.wiki-loot-row.rarity-uncommon .wiki-loot-name { color: #5fc25f; }
+.wiki-loot-row.rarity-rare .wiki-loot-name { color: #5f9ee5; }
+.wiki-loot-row.rarity-epic .wiki-loot-name { color: #b574d8; }
+.wiki-loot-row.rarity-legendary .wiki-loot-name { color: #e0a83a; }
+.wiki-loot-meta { color: #888; font-size: 10px; }
+.wiki-item-header { display: flex; gap: 12px; align-items: center; margin-bottom: 8px; }
+.wiki-item-sprite { width: 56px; height: 56px; flex-shrink: 0; }
+.wiki-item-name { font-family: 'IM Fell DW Pica', serif; font-size: 18px; }
+.wiki-item-name.rarity-common { color: #bcbcbc; }
+.wiki-item-name.rarity-uncommon { color: #5fc25f; }
+.wiki-item-name.rarity-rare { color: #5f9ee5; }
+.wiki-item-name.rarity-epic { color: #b574d8; }
+.wiki-item-name.rarity-legendary { color: #e0a83a; }
+.wiki-item-sub { color: #a89870; font-size: 11px; font-style: italic; }

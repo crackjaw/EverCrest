@@ -1,0 +1,35 @@
+.evercrest-toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  background: var(--eq-bg-stone);
+  border-bottom: 1px solid var(--eq-border-amber);
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  gap: 4px;
+  z-index: 50;
+}
+
+.evercrest-toolbar button {
+  padding: 4px 12px;
+  font-size: 10px;
+  background: transparent;
+  border: 1px solid var(--eq-border-dim);
+  color: var(--eq-text-primary);
+  cursor: pointer;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.evercrest-toolbar button:hover {
+  background: rgba(212, 160, 23, 0.1);
+  border-color: var(--eq-border-amber);
+}
+
+.evercrest-toolbar .settings-button {
+  margin-left: auto;
+  color: var(--eq-text-amber);
+}

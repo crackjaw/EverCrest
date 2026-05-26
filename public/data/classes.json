@@ -1,0 +1,62 @@
+[
+  {
+    "id": "warrior",
+    "name": "Warrior",
+    "description": "Stalwart melee defenders. Warriors absorb blows with heavy armor and keep enemies focused with shouts and taunts.",
+    "baseStats": { "str": 75, "sta": 80, "int": 60, "wis": 65, "agi": 70, "dex": 70, "cha": 65 },
+    "hitPointsPerLevel": 14,
+    "manaPerLevel": 0,
+    "primaryStat": "str",
+    "manaUser": false,
+    "pureCaster": false,
+    "meleeCapable": true,
+    "armorRestrictions": ["cloth", "leather", "chain", "plate"],
+    "weaponRestrictions": [
+      "1h_blunt",
+      "1h_slashing",
+      "1h_piercing",
+      "2h_blunt",
+      "2h_slashing",
+      "bow",
+      "thrown",
+      "shield"
+    ],
+    "meditation": false,
+    "startingSpells": [],
+    "startingSkills": ["1h_blunt", "1h_slashing", "shield_block", "taunt"]
+  },
+  {
+    "id": "magician",
+    "name": "Magician",
+    "description": "Elemental conjurers. Magicians summon flame and earth pets to fight beside them, and unleash devastating direct damage.",
+    "baseStats": { "str": 60, "sta": 65, "int": 80, "wis": 70, "agi": 65, "dex": 70, "cha": 65 },
+    "hitPointsPerLevel": 8,
+    "manaPerLevel": 14,
+    "primaryStat": "int",
+    "manaUser": true,
+    "pureCaster": true,
+    "meleeCapable": false,
+    "armorRestrictions": ["cloth"],
+    "weaponRestrictions": ["1h_blunt"],
+    "meditation": true,
+    "startingSpells": ["mag_burn", "mag_summon_minor_fire"],
+    "startingSkills": ["meditation", "conjuration"]
+  },
+  {
+    "id": "druid",
+    "name": "Druid",
+    "description": "Wardens of nature. Druids balance healing magic, nature damage, and self-buffs to survive solo across the wilderness.",
+    "baseStats": { "str": 65, "sta": 70, "int": 65, "wis": 80, "agi": 70, "dex": 70, "cha": 70 },
+    "hitPointsPerLevel": 10,
+    "manaPerLevel": 12,
+    "primaryStat": "wis",
+    "manaUser": true,
+    "pureCaster": false,
+    "meleeCapable": true,
+    "armorRestrictions": ["cloth", "leather"],
+    "weaponRestrictions": ["1h_blunt", "2h_blunt"],
+    "meditation": true,
+    "startingSpells": ["dru_minor_heal", "dru_thorns"],
+    "startingSkills": ["meditation", "1h_blunt", "alteration"]
+  }
+]

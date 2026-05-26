@@ -1,0 +1,20 @@
+.evercrest-death-modal {
+  text-align: center;
+  max-width: 480px;
+  padding: 32px;
+}
+
+.evercrest-death-modal h2 {
+  color: var(--eq-text-error);
+  margin-bottom: 12px;
+}
+
+.evercrest-death-modal p {
+  color: var(--eq-text-amber);
+  font-family: 'Courier New', monospace;
+  margin-bottom: 16px;
+}
+
+.evercrest-death-modal .evercrest-button-row {
+  justify-content: center;
+}

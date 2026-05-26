@@ -1,0 +1,39 @@
+{
+  "main_menu": {
+    "title": "EverCrest",
+    "select_server": "SELECT A SERVER",
+    "play": "Play EverCrest",
+    "enter_world": "Enter World",
+    "settings": "Settings",
+    "credits": "Credits",
+    "quit": "Quit",
+    "quit_confirm": "Are you sure you want to leave EverCrest?"
+  },
+  "character_creator": {
+    "title": "Create a New Character",
+    "name_label": "Character Name:",
+    "cancel": "Cancel",
+    "create": "Create Character"
+  },
+  "settings": {
+    "title": "Settings",
+    "audio": "Audio",
+    "music_volume": "Music Volume",
+    "sfx_volume": "SFX Volume",
+    "master_mute": "Master Mute",
+    "display": "Display",
+    "crt_overlay": "CRT Scanline Effect",
+    "show_fps": "Show FPS Counter",
+    "close": "Close"
+  },
+  "credits": {
+    "title": "Credits",
+    "body": "EverCrest\nAn incremental tribute to the early days of EverQuest.\n\nDesign, Code & Art: You.\nWith inspiration from Verant Interactive's original EverQuest (1999).\n\nThis is a fan tribute project, not affiliated with Daybreak Game Company.",
+    "close": "Close"
+  },
+  "errors": {
+    "generic": "An unexpected error occurred.",
+    "reload": "Reload Page",
+    "copy_diagnostics": "Copy Diagnostics"
+  }
+}

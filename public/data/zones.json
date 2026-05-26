@@ -1,0 +1,122 @@
+[
+  {
+    "id": "surefall_glade",
+    "name": "Surefall Glade",
+    "description": "A peaceful ranger camp tucked into the forest. Safe enough for new adventurers to learn the basics.",
+    "levelRange": { "min": 1, "max": 5 },
+    "backgroundAssetKey": "zone_surefall_glade",
+    "musicAssetKey": "music_surefall",
+    "ambientSfxKeys": ["amb_forest_birds"],
+    "mobPool": [
+      { "mobId": "fire_beetle", "weight": 5, "maxConcurrent": 3 },
+      { "mobId": "decaying_skeleton", "weight": 2, "maxConcurrent": 2 },
+      { "mobId": "young_grizzly", "weight": 1, "maxConcurrent": 1 }
+    ],
+    "connections": [
+      { "fromZoneId": "surefall_glade", "toZoneId": "blackburrow", "description": "A worn path leads down into the gnoll caves." }
+    ],
+    "isTutorial": true
+  },
+  {
+    "id": "blackburrow",
+    "name": "Blackburrow",
+    "description": "A warren of gnoll caves dug beneath the eastern hills. Dim, damp, and full of yips.",
+    "levelRange": { "min": 5, "max": 15 },
+    "backgroundAssetKey": "zone_blackburrow",
+    "musicAssetKey": "music_blackburrow",
+    "ambientSfxKeys": ["amb_cave_drips"],
+    "mobPool": [
+      { "mobId": "gnoll_pup", "weight": 5, "maxConcurrent": 4 },
+      { "mobId": "gnoll_warrior", "weight": 3, "maxConcurrent": 3 },
+      { "mobId": "gnoll_shaman", "weight": 1, "maxConcurrent": 1 }
+    ],
+    "connections": [
+      { "fromZoneId": "blackburrow", "toZoneId": "surefall_glade" },
+      {
+        "fromZoneId": "blackburrow",
+        "toZoneId": "everfrost",
+        "unlockCondition": { "type": "level", "requiredLevel": 12 },
+        "description": "Cold air blows from a frost-locked passage to the north."
+      }
+    ],
+    "isTutorial": false
+  },
+  {
+    "id": "everfrost",
+    "name": "Everfrost",
+    "description": "An endless tundra. Wolves prowl the snowfields and giants lumber in the deep distance.",
+    "levelRange": { "min": 15, "max": 30 },
+    "backgroundAssetKey": "zone_everfrost",
+    "musicAssetKey": "music_everfrost",
+    "ambientSfxKeys": ["amb_wind_howl"],
+    "mobPool": [
+      { "mobId": "snow_wolf", "weight": 5, "maxConcurrent": 3 },
+      { "mobId": "frost_goblin", "weight": 3, "maxConcurrent": 3 },
+      { "mobId": "ice_bear", "weight": 1, "maxConcurrent": 1 }
+    ],
+    "connections": [
+      { "fromZoneId": "everfrost", "toZoneId": "blackburrow" },
+      {
+        "fromZoneId": "everfrost",
+        "toZoneId": "highpass_hold",
+        "unlockCondition": { "type": "level", "requiredLevel": 28 }
+      }
+    ],
+    "isTutorial": false
+  },
+  {
+    "id": "highpass_hold",
+    "name": "Highpass Hold",
+    "description": "A perilous mountain pass linking distant kingdoms. Hill giants and bandits prey on travelers.",
+    "levelRange": { "min": 30, "max": 45 },
+    "backgroundAssetKey": "zone_highpass",
+    "musicAssetKey": "music_highpass",
+    "ambientSfxKeys": ["amb_mountain_wind"],
+    "mobPool": [
+      { "mobId": "bandit_thug", "weight": 4, "maxConcurrent": 3 },
+      { "mobId": "bandit_archer", "weight": 3, "maxConcurrent": 2 },
+      { "mobId": "hill_giant", "weight": 1, "maxConcurrent": 1 }
+    ],
+    "connections": [
+      { "fromZoneId": "highpass_hold", "toZoneId": "everfrost" },
+      {
+        "fromZoneId": "highpass_hold",
+        "toZoneId": "kithicor_forest",
+        "unlockCondition": { "type": "level", "requiredLevel": 42 },
+        "description": "An overgrown trail descends into a haunted wood."
+      }
+    ],
+    "isTutorial": false
+  },
+  {
+    "id": "kithicor_forest",
+    "name": "Kithicor Forest",
+    "description": "A once-peaceful wood now corrupted by an ancient evil. Undead stir under twisted canopies.",
+    "levelRange": { "min": 45, "max": 60 },
+    "backgroundAssetKey": "zone_kithicor",
+    "musicAssetKey": "music_kithicor",
+    "ambientSfxKeys": ["amb_eerie_whispers"],
+    "mobPool": [
+      { "mobId": "shadow_wolf", "weight": 4, "maxConcurrent": 3 },
+      { "mobId": "fallen_knight", "weight": 3, "maxConcurrent": 2 },
+      { "mobId": "lich_apprentice", "weight": 1, "maxConcurrent": 1 }
+    ],
+    "connections": [
+      { "fromZoneId": "kithicor_forest", "toZoneId": "highpass_hold" }
+    ],
+    "isTutorial": false
+  },
+  {
+    "id": "plane_of_power",
+    "name": "Plane of Power",
+    "description": "A liminal space between mortal lives. Brief and unsettling.",
+    "levelRange": { "min": 50, "max": 50 },
+    "backgroundAssetKey": "zone_plane_of_power",
+    "musicAssetKey": "music_pop",
+    "ambientSfxKeys": [],
+    "mobPool": [],
+    "connections": [],
+    "isTutorial": false,
+    "isPrestigeZone": true
+  }
+]

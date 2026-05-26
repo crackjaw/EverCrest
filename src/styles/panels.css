@@ -1,0 +1,69 @@
+.panel {
+  background: var(--eq-bg-stone);
+  border: 2px solid var(--eq-border-amber);
+  box-shadow: var(--eq-glow-soft);
+  color: var(--eq-text-primary);
+  font-family: var(--eq-font-pixel);
+  position: absolute;
+  padding: 8px;
+  min-width: 200px;
+  min-height: 100px;
+  pointer-events: auto;
+}
+
+.panel-title-bar {
+  background: var(--eq-bg-panel);
+  color: var(--eq-text-amber);
+  padding: 4px 8px;
+  font-size: 11px;
+  cursor: move;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: -8px -8px 8px -8px;
+  border-bottom: 1px solid var(--eq-border-dim);
+}
+
+.panel-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.panel-control-button {
+  background: transparent;
+  color: var(--eq-text-amber);
+  border: 1px solid var(--eq-border-dim);
+  padding: 2px 6px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.panel-resize-handle {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 14px;
+  height: 14px;
+  cursor: nwse-resize;
+  background: linear-gradient(
+    135deg,
+    transparent 50%,
+    var(--eq-border-amber) 50%,
+    var(--eq-border-amber) 60%,
+    transparent 60%
+  );
+}
+
+.panel.minimized {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.panel.minimized .panel-body {
+  display: none;
+}
+
+.panel.minimized .panel-resize-handle {
+  display: none;
+}

@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "topLevelKeys": [
+    "saveVersion",
+    "createdAt",
+    "updatedAt",
+    "characterName",
+    "characterClass",
+    "characterLevel",
+    "checksum",
+    "state"
+  ],
+  "stateKeys": [
+    "character",
+    "inventory",
+    "world",
+    "combat",
+    "automation",
+    "prestige",
+    "uiLayout"
+  ]
+}

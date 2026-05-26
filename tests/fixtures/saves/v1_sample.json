@@ -1,0 +1,52 @@
+{
+  "saveVersion": 1,
+  "createdAt": "2026-05-20T00:00:00.000Z",
+  "updatedAt": "2026-05-20T00:00:00.000Z",
+  "characterName": "Aenor",
+  "characterClass": "warrior",
+  "characterLevel": 15,
+  "checksum": "0000000000000000000000000000000000000000000000000000000000000000",
+  "state": {
+    "character": {
+      "name": "Aenor",
+      "classId": "warrior",
+      "level": 15,
+      "experience": 100,
+      "experienceDebt": 0,
+      "baseStats": { "str": 25, "sta": 20, "int": 10, "wis": 10, "agi": 15, "dex": 15, "cha": 10 },
+      "unallocatedStatPoints": 0,
+      "currentHP": 200,
+      "currentMP": 50,
+      "knownSpells": [],
+      "memorizedSpells": [null, null, null, null, null, null, null, null, null],
+      "memorizedCooldowns": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "skills": {},
+      "isDead": false
+    },
+    "inventory": {
+      "equipment": {},
+      "containers": [null, null, null, null, null, null, null, null],
+      "bagContents": [[], [], [], [], [], [], [], []],
+      "copper": 0
+    },
+    "world": { "activeZoneId": "blackburrow", "lastEnteredAt": "2026-05-20T00:00:00.000Z" },
+    "combat": {},
+    "automation": { "apBalance": 0, "unlockedAbilities": [], "campScriptActive": false, "totalKills": 0 },
+    "prestige": {},
+    "uiLayout": {
+      "panels": {},
+      "combatLogFilters": {
+        "hitsToMob": true,
+        "hitsFromMob": true,
+        "missByYou": true,
+        "missByMob": true,
+        "spellCast": true,
+        "spellHit": true,
+        "loot": true,
+        "xp": true,
+        "system": true
+      },
+      "selectedInventoryContainerIndex": null
+    }
+  }
+}

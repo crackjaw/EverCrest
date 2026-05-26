@@ -1,0 +1,23 @@
+{
+  "zones": {
+    "surefall_glade": "Surefall Glade",
+    "blackburrow": "Blackburrow",
+    "everfrost": "Everfrost",
+    "highpass_hold": "Highpass Hold",
+    "kithicor_forest": "Kithicor Forest"
+  },
+  "classes": {
+    "warrior": "Warrior",
+    "magician": "Magician",
+    "druid": "Druid"
+  },
+  "stats": {
+    "str": "Strength",
+    "sta": "Stamina",
+    "int": "Intelligence",
+    "wis": "Wisdom",
+    "agi": "Agility",
+    "dex": "Dexterity",
+    "cha": "Charisma"
+  }
+}

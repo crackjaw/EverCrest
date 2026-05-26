@@ -1,0 +1,28 @@
+{
+  "warrior": {
+    "1h_blunt": 5,
+    "1h_slashing": 5,
+    "1h_piercing": 5,
+    "2h_blunt": 5,
+    "2h_slashing": 5,
+    "shield_block": 5,
+    "taunt": 5,
+    "bow": 4,
+    "thrown": 4
+  },
+  "magician": {
+    "1h_blunt": 2,
+    "meditation": 5,
+    "conjuration": 5,
+    "evocation": 5,
+    "abjuration": 4
+  },
+  "druid": {
+    "1h_blunt": 4,
+    "2h_blunt": 4,
+    "meditation": 5,
+    "alteration": 5,
+    "evocation": 4,
+    "abjuration": 4
+  }
+}

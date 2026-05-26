@@ -1,0 +1,73 @@
+.evercrest-tooltip {
+  position: fixed;
+  background: var(--eq-bg-dark);
+  border: 1px solid var(--eq-border-amber);
+  color: var(--eq-text-primary);
+  font-family: var(--eq-font-body);
+  font-size: 12px;
+  padding: 6px 10px;
+  max-width: 320px;
+  pointer-events: none;
+  z-index: 2000;
+  box-shadow: var(--eq-glow-soft);
+}
+
+.item-tooltip {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 200px;
+}
+
+.item-tooltip-name {
+  font-family: var(--eq-font-display, 'IM Fell DW Pica', serif);
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid var(--eq-border-dim);
+  padding-bottom: 3px;
+  margin-bottom: 2px;
+}
+
+.item-tooltip-type {
+  font-size: 11px;
+  color: #a89870;
+  font-style: italic;
+}
+
+.item-tooltip-row {
+  font-size: 12px;
+  color: #cabe8a;
+}
+
+.item-tooltip-damage {
+  color: #e0a83a;
+  font-weight: bold;
+}
+
+.item-tooltip-stats {
+  color: #88cc88;
+  font-family: monospace;
+}
+
+.item-tooltip-classes {
+  color: #88aaff;
+}
+
+.item-tooltip-footer {
+  font-size: 11px;
+  color: #888;
+  margin-top: 2px;
+  padding-top: 3px;
+  border-top: 1px solid var(--eq-border-dim);
+}
+
+.item-tooltip-lore {
+  font-size: 11px;
+  color: #b8a888;
+  font-style: italic;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid var(--eq-border-dim);
+  white-space: pre-wrap;
+}
